@@ -1,0 +1,6 @@
+{
+  "name": "Imposter",
+  "description": "A pass-and-play party game featuring Malayalam & Tamil movies where one player must bluff as the imposter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
